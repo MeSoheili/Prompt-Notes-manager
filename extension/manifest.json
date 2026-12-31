@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt & Notes Manager",
+  "description": "Save, organize, search and copy your AI prompts and notes from a side panel. Markdown/HTML preview, sync and backup.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "114",
+  "action": {
+    "default_title": "Open Prompt & Notes Manager"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["sidePanel", "storage", "clipboardWrite"],
+  "host_permissions": []
+}

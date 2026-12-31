@@ -1,0 +1,63 @@
+import type { Item } from '@/types';
+
+export function createStarterItems(): Item[] {
+  const createdAt = Date.now();
+  return [
+    {
+      id: 'starter-prompt-weekly-plan',
+      kind: 'prompt',
+      title: 'Weekly planning partner',
+      content: 'Act as my thoughtful planning partner. Help me turn these priorities into a realistic weekly plan:\n\n{{priorities}}\n\nMy available time and constraints:\n{{constraints}}\n\nSuggest a focused plan with 3 top outcomes, time blocks, and one thing to intentionally leave out.',
+      category: 'Planning',
+      subcategory: 'Productivity',
+      tags: ['planning', 'productivity', 'starter'],
+      color: 'sky',
+      icon: 'P',
+      pinned: false,
+      createdAt,
+      updatedAt: createdAt,
+    },
+    {
+      id: 'starter-prompt-explain',
+      kind: 'prompt',
+      title: 'Explain a complex idea simply',
+      content: 'Explain {{topic}} for {{audience}}. Start with a one-sentence summary, then use a simple analogy, a concrete example, and a short list of common misunderstandings. Keep the tone clear and encouraging.',
+      category: 'Learning',
+      subcategory: 'Explainers',
+      tags: ['learning', 'writing', 'starter'],
+      color: 'emerald',
+      icon: 'E',
+      pinned: false,
+      createdAt: createdAt - 1000,
+      updatedAt: createdAt - 1000,
+    },
+    {
+      id: 'starter-note-prompt-patterns',
+      kind: 'note',
+      title: 'Prompt patterns that work',
+      content: '# A useful prompt structure\n\n1. Give the assistant a clear role.\n2. Explain the context and desired audience.\n3. Describe the outcome and format.\n4. Add constraints and examples.\n5. Ask for a quick self-check before the final answer.\n\nUse `{{variable}}` placeholders when the same prompt will be reused with different inputs.',
+      category: 'Reference',
+      subcategory: 'AI basics',
+      tags: ['reference', 'prompts', 'starter'],
+      color: 'amber',
+      icon: 'N',
+      pinned: false,
+      createdAt: createdAt - 2000,
+      updatedAt: createdAt - 2000,
+    },
+    {
+      id: 'starter-note-capture',
+      kind: 'note',
+      title: 'Quick capture template',
+      content: '## Idea\n\nWhat I noticed:\n\n## Why it matters\n\n## Next action\n\n- [ ] Decide whether this belongs in a prompt, note, or project list.',
+      category: 'Reference',
+      subcategory: 'Capture',
+      tags: ['notes', 'workflow', 'starter'],
+      color: 'rose',
+      icon: 'Q',
+      pinned: false,
+      createdAt: createdAt - 3000,
+      updatedAt: createdAt - 3000,
+    },
+  ];
+}
